@@ -10,8 +10,8 @@
     "type": "git",
     "url": "git+https://github.com/omanshchoudhary/mini-sql-engine.git"
   },
-  "license": "ISC",
-  "author": "",
+  "license": "MIT",
+  "author": "Omansh Choudhary",
   "type": "module",
   "scripts": {
     "dev": "tsx src/index.ts",

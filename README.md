@@ -1,4 +1,4 @@
-# mini-sql-engine
+# Mini SQL Engine
 
 A lightweight SQL engine for querying in-memory JSON datasets.
 
@@ -71,3 +71,7 @@ npm test           # run the tokenizer, parser, and execution tests
 npm run typecheck  # check TypeScript types
 npm run build      # compile to dist/
 ```
+
+## License
+
+Released under the [MIT License](LICENSE). Part of [square-one](https://github.com/omanshchoudhary/square-one), a collection of systems and CS projects.
